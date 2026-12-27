@@ -1,0 +1,5 @@
+langgraph>=1.0
+scikit-learn>=1.5
+streamlit>=1.50
+openai>=3.70
+pydantic>=2
